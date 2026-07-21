@@ -17,6 +17,13 @@ Machine Learning and Deep Learning models. After extensive evaluation,
 
 <hr/>
 
+<h2>🏗️ System Architecture</h2>
+
+<img width="960" height="453" alt="Capstone" src="https://github.com/user-attachments/assets/2f1daa45-9803-45c7-9b1a-6d5664a0da2d" />
+
+
+
+
 <h2>📊 Dataset</h2>
 <ul>
   <li><b>Source:</b> <a href="https://www.kaggle.com/datasets/mohamedhanyyy/chest-ctscan-images">Kaggle – Chest CT Scan Images</a></li>
