@@ -19,8 +19,9 @@ Machine Learning and Deep Learning models. After extensive evaluation,
 
 <h2>🏗️ System Architecture</h2>
 
-<img width="960" height="453" alt="Capstone" src="https://github.com/user-attachments/assets/2f1daa45-9803-45c7-9b1a-6d5664a0da2d" />
-
+<p align="center">
+  <img src="arch.svg" width="900" alt="System Architecture">
+</p>
 
 
 
